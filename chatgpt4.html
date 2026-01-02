@@ -1,0 +1,213 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAYKAYGREEN CONSULT</title>
+    <link rel="stylesheet" href="style2.css">
+
+    <style>
+        /* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Body ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+    line-height: 1.6;
+}
+
+/* ===== Headings ===== */
+h1, h2, h3 {
+    color: #065f46;
+    letter-spacing: 0.5px;
+}
+
+/* ===== Links ===== */
+a {
+    color: #065f46;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #84cc16;
+}
+
+/* ===== Dashboard ===== */
+.dashboard {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}
+
+/* ===== Service Cards ===== */
+.service {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-left: 6px solid #065f46;
+    padding: 1.5rem;
+    flex: 1 1 250px;
+    border-radius: 10px;
+    box-shadow: 0 8px 15px rgba(15, 23, 42, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.service:hover {
+    transform: translateY(-4px);
+}
+
+/* ===== Table ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 0.9rem;
+}
+
+td {
+    border: 1px solid #e5e7eb;
+    padding: 0.8rem;
+    text-align: center;
+}
+
+/* ===== Form ===== */
+form {
+    max-width: 500px;
+    margin-top: 1rem;
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 8px 15px rgba(15, 23, 42, 0.08);
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+    font-weight: 600;
+    color: #065f46;
+}
+
+input {
+    width: 100%;
+    padding: 0.65rem;
+    margin-top: 0.4rem;
+    border: 1px solid #cbd5f5;
+    border-radius: 6px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #84cc16;
+}
+
+/* ===== Button ===== */
+button {
+    margin-top: 1.2rem;
+    padding: 0.75rem;
+    width: 100%;
+    border: none;
+    background-color: #065f46;
+    color: #ffffff;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #84cc16;
+    color: #0f172a;
+}
+
+ 
+
+
+    </style>
+</head>
+
+<body>
+
+<a href="index 5.html">Home</a>
+<a href="index 6.html">About</a>
+
+<h1>HAYKAYGREEN CONSULT</h1>
+
+<p>At HAYKAYGREEN CONSULT we offer:</p>
+
+<div class="dashboard">
+    <div class="service">Real Estate Consultancy and Management</div>
+    <div class="service">Human Capacity Development and Recruitment</div>
+    <div class="service">Staff Development and Training</div>
+    <div class="service">Business Management and Image Consultancy</div>
+    <div class="service">HRM Consultancy and Training</div>
+</div>
+
+<section id="schedule">
+    <h2>Service Schedule</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Service</th>
+                <th>Days Available</th>
+                <th>Time</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Real Estate Consulting</td>
+                <td>Monday – Friday</td>
+                <td>9am – 4pm</td>
+            </tr>
+            <tr>
+                <td>HR Training</td>
+                <td>Weekends</td>
+                <td>10am – 2pm</td>
+            </tr>
+            <tr>
+                <td>Business Advisory</td>
+                <td>Monday – Thursday</td>
+                <td>11am – 3pm</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="contact">
+    <h2>Employment Application</h2>
+    <p>Please fill the form below to apply for employment.</p>
+
+    <form action="#" method="post">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<h3>
+If you are interested in being a Consultant, Personal Assistant,
+Secretary or Project Supervisor kindly fill the form below
+</h3>
+
+<a href="awwalii register.html">REGISTER</a>
+
+</body>
+</html>
